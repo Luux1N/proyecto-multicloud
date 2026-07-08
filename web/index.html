@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Final MultiCloud</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6f8;color:#222;margin:0;padding:0}header{background:#0f172a;color:white;padding:45px 20px;text-align:center}header h1{margin:0;font-size:34px}header p{margin-top:12px;font-size:18px}main{max-width:950px;margin:30px auto;background:white;padding:30px;border-radius:12px;box-shadow:0 0 10px rgba(0,0,0,.08)}.card{border:1px solid #ddd;padding:18px;border-radius:8px;margin:15px 0;background:#fff}.card h3{margin-top:0;color:#0f172a}code{background:#eee;padding:3px 6px;border-radius:4px}a{color:#2563eb;font-weight:bold}ul{line-height:1.8}.estado{background:#dcfce7;border:1px solid #86efac;padding:12px;border-radius:8px;margin-bottom:20px}footer{text-align:center;padding:20px;color:#555;font-size:14px}
+  </style>
+</head>
+<body>
+  <header><h1>Proyecto Final MultiCloud</h1><p>Arquitectura distribuida usando Cloudflare, Azure, AWS y Supabase</p></header>
+  <main>
+    <div class="estado"><strong>Estado:</strong> Sistema desplegado públicamente y funcionando.</div>
+    <h2>Estado del sistema</h2>
+    <p>Arquitectura MultiCloud con dominio propio, DNS en Cloudflare, balanceo con Nginx, backends en Azure y AWS, y base de datos PostgreSQL en Supabase.</p>
+    <div class="card"><h3>DNS y dominio</h3><p>Proveedor: <strong>Cloudflare</strong></p><p>Dominio: <code>proyectomulticloud.dev</code></p><p>API: <code>api.proyectomulticloud.dev</code></p><p>HTTPS: <strong>Activo mediante Cloudflare</strong></p></div>
+    <div class="card"><h3>Backend 1</h3><p>Proveedor: <strong>Microsoft Azure</strong></p><p>Servidor: <code>vm-backend-azure-1</code></p><p>IP privada: <code>10.0.0.4</code></p></div>
+    <div class="card"><h3>Backend 2</h3><p>Proveedor: <strong>Amazon Web Services AWS</strong></p><p>Servidor: <code>ip-172-31-9-157.mx-central-1.compute.internal</code></p><p>IP privada: <code>172.31.9.157</code></p></div>
+    <div class="card"><h3>Balanceo de carga</h3><p>Nginx en Azure distribuye tráfico entre Azure y AWS.</p><p><a href="https://api.proyectomulticloud.dev" target="_blank">https://api.proyectomulticloud.dev</a></p></div>
+    <div class="card"><h3>Base de datos</h3><p>Proveedor: <strong>Supabase</strong></p><p>Motor: <code>PostgreSQL</code></p><p>Tabla: <code>visitas</code></p><p><a href="https://api.proyectomulticloud.dev/db" target="_blank">https://api.proyectomulticloud.dev/db</a></p></div>
+    <div class="card"><h3>Componentes implementados</h3><ul><li>Dominio público</li><li>DNS Cloudflare</li><li>HTTPS Cloudflare</li><li>Backend Azure</li><li>Backend AWS</li><li>Nginx proxy inverso y balanceador</li><li>Supabase PostgreSQL</li><li>Correo con dominio por ImprovMX</li></ul></div>
+  </main>
+  <footer>Proyecto Final MultiCloud - Arquitectura distribuida</footer>
+</body>
+</html>
